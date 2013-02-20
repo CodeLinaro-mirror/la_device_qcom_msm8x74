@@ -1,0 +1,6 @@
+/dev/ion                  0666   system     system
+
+/dev/media*               0660   system     camera
+/dev/v4l-subdev*          0660   system     camera
+
+/dev/i2c-5                0660   media      media
