@@ -1,4 +1,4 @@
-#import init.qcom.usb.rc
+import init.qcom.usb.rc
 
 on init
     # See storage config details at http://source.android.com/tech/storage/

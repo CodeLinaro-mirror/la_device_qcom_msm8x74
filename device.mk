@@ -16,6 +16,7 @@
 
 PRODUCT_COPY_FILES := \
     device/qcom/msm8x74/init.qcom.rc:root/init.qcom.rc \
+    device/qcom/msm8x74/init.qcom.usb.rc:root/init.qcom.usb.rc \
     device/qcom/msm8x74/fstab.qcom:root/fstab.qcom \
     device/qcom/msm8x74/ueventd.qcom.rc:root/ueventd.qcom.rc
 
