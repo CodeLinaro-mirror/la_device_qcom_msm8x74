@@ -66,8 +66,8 @@ PRODUCT_AAPT_PREF_CONFIG := xhdpi
 
 PRODUCT_CHARACTERISTICS := tablet,nosdcard
 
-#DEVICE_PACKAGE_OVERLAYS := \
-#    device/qcom/msm8x74/overlay
+DEVICE_PACKAGE_OVERLAYS := \
+    device/qcom/msm8x74/overlay
 
 # for now include gralloc here. should come from hardware/samsung_slsi/exynos5
 PRODUCT_PACKAGES += \
