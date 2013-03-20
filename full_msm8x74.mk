@@ -42,4 +42,5 @@ PRODUCT_DEVICE := msm8x74
 PRODUCT_BRAND := Android
 PRODUCT_MODEL := Full AOSP on MSM8x74
 PRODUCT_MANUFACTURER := Qualcomm
-PRODUCT_RESTRICT_VENDOR_FILES := owner path
+#STOPSHIP HACK: needed until qcom gpu libs are moved to /vendor
+PRODUCT_RESTRICT_VENDOR_FILES := owner
