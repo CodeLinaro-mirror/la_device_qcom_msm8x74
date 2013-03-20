@@ -14,7 +14,14 @@
 # limitations under the License.
 #
 
+ifeq ($(TARGET_PREBUILT_KERNEL),)
+LOCAL_KERNEL := device/qcom/msm8x74/zImage-dtb.msm8974-v1-mtp
+else
+LOCAL_KERNEL := $(TARGET_PREBUILT_KERNEL)
+endif
+
 PRODUCT_COPY_FILES := \
+    $(LOCAL_KERNEL):kernel \
     device/qcom/msm8x74/init.qcom.rc:root/init.qcom.rc \
     device/qcom/msm8x74/init.qcom.usb.rc:root/init.qcom.usb.rc \
     device/qcom/msm8x74/fstab.qcom:root/fstab.qcom \
