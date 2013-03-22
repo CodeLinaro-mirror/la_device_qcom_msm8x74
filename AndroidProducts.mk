@@ -14,4 +14,4 @@
 # limitations under the License.
 #
 
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/full_msm8x74.mk
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/aosp_msm8x74.mk $(LOCAL_DIR)/full_msm8x74.mk
