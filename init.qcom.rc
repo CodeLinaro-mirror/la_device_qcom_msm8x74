@@ -36,6 +36,9 @@ on fs
     mount_all /fstab.qcom
     setprop ro.crypto.fuse_sdcard true
 
+    # Load ADSP firmware
+    write /sys/devices/fe200000.qcom,lpass/boot 1
+
 # virtual sdcard daemon running as media_rw (1023)
 service sdcard /system/bin/sdcard /data/media /mnt/shell/emulated 1023 1023
     class late_start
