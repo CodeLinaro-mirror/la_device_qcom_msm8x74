@@ -37,7 +37,7 @@ PRODUCT_PROPERTY_OVERRIDES := \
 $(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base.mk)
 $(call inherit-product, device/qcom/msm8x74/device.mk)
 
-PRODUCT_NAME := full_msm8x74
+PRODUCT_NAME := aosp_msm8x74
 PRODUCT_DEVICE := msm8x74
 PRODUCT_BRAND := Android
 PRODUCT_MODEL := AOSP on MSM8x74
