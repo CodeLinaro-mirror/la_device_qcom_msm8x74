@@ -52,8 +52,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/msm8x74/media_codecs.xml:system/etc/media_codecs.xml
 
-
 # audio
+PRODUCT_PACKAGES += \
+	audio.primary.msm8x74 \
+	audio.a2dp.default \
+	audio.usb.default \
+	audio.r_submix.default
+
 #PRODUCT_PACKAGES += \
 #    audio.primary.manta \
 #    audio.a2dp.default \
@@ -62,12 +67,12 @@ PRODUCT_COPY_FILES += \
 #    audio.r_submix.default
 
 # audio mixer paths
-#PRODUCT_COPY_FILES += \
-#    device/qcom/msm8x74/mixer_paths.xml:system/etc/mixer_paths.xml
+PRODUCT_COPY_FILES += \
+    device/qcom/msm8x74/mixer_paths.xml:system/etc/mixer_paths.xml
 
 # audio policy configuration
-#PRODUCT_COPY_FILES += \
-#    device/qcom/msm8x74/audio_policy.conf:system/etc/audio_policy.conf
+PRODUCT_COPY_FILES += \
+    device/qcom/msm8x74/audio_policy.conf:system/etc/audio_policy.conf
 
 # audio effects
 #PRODUCT_COPY_FILES += \
