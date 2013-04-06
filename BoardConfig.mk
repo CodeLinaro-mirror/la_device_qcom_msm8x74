@@ -45,7 +45,6 @@ BOARD_CHARGER_DISABLE_INIT_BLANK := true
 TARGET_RECOVERY_PIXEL_FORMAT := RGBX_8888
 TARGET_RELEASETOOLS_EXTENSIONS := device/samsung/manta
 
-# TODO: Move to the arch specific file
-BOARD_USES_ALSA_AUDIO:= true
-BOARD_USES_LEGACY_ALSA_AUDIO:= false
 BOARD_USES_FLUENCE_INCALL := true
+
+include hardware/qcom/msm8x74/BoardConfigCommon.mk
