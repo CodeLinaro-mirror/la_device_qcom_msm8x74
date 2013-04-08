@@ -54,7 +54,7 @@ PRODUCT_COPY_FILES += \
 
 # audio
 PRODUCT_PACKAGES += \
-	audio.primary.msm8x74 \
+	audio.primary.msm8974 \
 	audio.a2dp.default \
 	audio.usb.default \
 	audio.r_submix.default
@@ -88,7 +88,7 @@ DEVICE_PACKAGE_OVERLAYS := \
 
 # for now include gralloc here. should come from hardware/samsung_slsi/exynos5
 PRODUCT_PACKAGES += \
-    gralloc.msm8x74
+    gralloc.msm8974
 
 PRODUCT_PACKAGES += \
     libion
