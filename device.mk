@@ -52,6 +52,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     device/qcom/msm8x74/media_codecs.xml:system/etc/media_codecs.xml
 
+# gps/location secuity configuration file
+PRODUCT_COPY_FILES += \
+    device/qcom/msm8960/sec_config:system/etc/sec_config
+
 # audio
 PRODUCT_PACKAGES += \
 	audio.primary.msm8974 \
